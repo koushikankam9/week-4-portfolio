@@ -1,0 +1,81 @@
+/* General Styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0; padding: 0;
+}
+
+header {
+  background: #004d40;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  padding: 50px 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+footer {
+  background: #004d40;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+/* Portfolio */
+.projects {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.card {
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 10px;
+  flex: 1 1 250px;
+  text-align: center;
+}
+
+/* To-Do List */
+#todo input, #todo button {
+  padding: 10px;
+  margin: 5px;
+}
+#taskList {
+  list-style: none;
+  padding: 0;
+  max-width: 400px;
+  margin: auto;
+}
+#taskList li {
+  background: #f4f4f4;
+  margin: 5px 0;
+  padding: 10px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Products */
+.controls {
+  margin-bottom: 20px;
+}
+.products {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.card-product {
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 8px;
+  width: 200px;
+}
